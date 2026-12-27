@@ -1,0 +1,36 @@
+# Local data, downloads and generated notebook products
+/data/
+/outputs/
+/rebuilt-results/
+/archives/
+/notebooks/archives/
+*.parquet
+*.geojson
+*.duckdb*
+*.sqlite*
+*.zip
+*.log
+
+# Private settings, credentials and local runtime
+.env
+.env.*
+**/.env*
+*.key
+*.pem
+*.p12
+*.pfx
+*.token
+*.secrets.*
+**/secrets.toml
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.AppleDouble
+._*
+.vscode/
+.idea/
+*~

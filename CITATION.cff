@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "Please cite this project and the original agencies for the data you use."
+title: "Travel in Manhattan after congestion pricing began"
+authors:
+  - name: "NYC Congestion Pricing Analysis Sources"
+version: "1.0.0"
+type: software
+abstract: "A descriptive comparison of travel in Manhattan during February to May 2024 and 2025, with roadway mileage, taxi and for-hire trips, estimated inbound subway trips and origin-area income."
+keywords:
+  - congestion pricing
+  - New York City
+  - transportation
+  - subway
+preferred-citation:
+  type: report
+  title: "Travel in Manhattan after congestion pricing began"
+  authors:
+    - name: "NYC Congestion Pricing Analysis Sources"
+  year: 2026
+  version: "1.0.0"

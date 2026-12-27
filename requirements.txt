@@ -1,0 +1,24 @@
+# Notebook environment, using the versions seen with Python 3.11.2.
+# Direct imports and key runtime backends. Transitive packages are not locked.
+ipykernel==7.3.0
+ipython==9.16.1
+jupyterlab==4.6.3
+duckdb==1.5.5
+geopandas==1.1.4
+matplotlib==3.11.1
+numpy==2.4.6
+pandas==3.0.5
+patsy==1.0.2
+pillow==12.3.0
+pyarrow==24.0.0
+pyogrio==0.13.0
+pyproj==3.7.2
+requests==2.34.2
+scipy==1.17.1
+shapely==2.1.2
+statsmodels==0.14.6
+urllib3==2.7.0
+
+# Standalone research report
+beautifulsoup4==4.15.0
+mistune==3.3.4

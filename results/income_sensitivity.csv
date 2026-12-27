@@ -1,0 +1,14 @@
+mode,variant,Q1_rank_shift,Q2_rank_shift,Q3_rank_shift,Q4_rank_shift,rho
+Subway OD,exclude_high_MOE_origins,0,0,0,0,1
+Subway OD,household_weighted_tract_median_quartiles,3,-1,-1,-1,-0.2
+Subway OD,unweighted_tract_median_quartiles,3,-1,-1,-1,-0.2
+Subway OD,primary,0,0,0,0,1
+Subway OD,800m_Euclidean_catchment,0,0,0,0,1
+Taxi/FHV,exclude_airport_outside_and_unknown,0,0,0,0,1
+Taxi/FHV,pool_airport_outside_and_unknown,0,0,0,0,1
+Taxi/FHV,exclude_high_MOE_origins,0,0,0,0,1
+Taxi/FHV,household_weighted_tract_median_quartiles,1,-1,1,-1,0.6
+Taxi/FHV,unweighted_tract_median_quartiles,1,-1,1,-1,0.6
+Taxi/FHV,primary,0,0,0,0,1
+Taxi/FHV,household_weighted_mean_of_tract_medians,0,0,0,0,1
+Taxi/FHV,household_weighted_median_of_tract_medians,0,1,-1,0,0.8
